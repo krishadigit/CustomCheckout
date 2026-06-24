@@ -1,0 +1,124 @@
+<?xml version="1.0"?>
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+
+    <table name="quote" resource="checkout">
+        <column xsi:type="text"
+                name="delivery_instructions"
+                nullable="true"
+                comment="Delivery Instructions"/>
+
+        <column xsi:type="text"
+                name="po_number"
+                nullable="true"
+                comment="PO Number"/>
+
+        <column xsi:type="text"
+                name="gst_number"
+                nullable="true"
+                comment="GST Number"/>
+    </table>
+
+    <table name="sales_order" resource="sales">
+        <column xsi:type="text"
+                name="delivery_instructions"
+                nullable="true"
+                comment="Delivery Instructions"/>
+
+        <column xsi:type="text"
+                name="po_number"
+                nullable="true"
+                comment="PO Number"/>
+
+        <column xsi:type="text"
+                name="gst_number"
+                nullable="true"
+                comment="GST Number"/>
+    </table>
+
+    <table name="sales_order_grid" resource="sales">
+        <column xsi:type="text"
+                name="delivery_instructions"
+                nullable="true"
+                comment="Delivery Instructions"/>
+
+        <column xsi:type="text"
+                name="po_number"
+                nullable="true"
+                comment="PO Number"/>
+
+        <column xsi:type="text"
+                name="gst_number"
+                nullable="true"
+                comment="GST Number"/>
+    </table>
+
+    <table name="sales_shipment" resource="sales">
+        <column xsi:type="text"
+                name="delivery_instructions"
+                nullable="true"
+                comment="Delivery Instructions"/>
+
+        <column xsi:type="text"
+                name="po_number"
+                nullable="true"
+                comment="PO Number"/>
+
+        <column xsi:type="text"
+                name="gst_number"
+                nullable="true"
+                comment="GST Number"/>
+    </table>
+
+    <table name="sales_shipment_grid" resource="sales">
+        <column xsi:type="text"
+                name="delivery_instructions"
+                nullable="true"
+                comment="Delivery Instructions"/>
+
+        <column xsi:type="text"
+                name="po_number"
+                nullable="true"
+                comment="PO Number"/>
+
+        <column xsi:type="text"
+                name="gst_number"
+                nullable="true"
+                comment="GST Number"/>
+    </table>
+
+    <table name="sales_invoice" resource="sales">
+        <column xsi:type="text"
+                name="delivery_instructions"
+                nullable="true"
+                comment="Delivery Instructions"/>
+
+        <column xsi:type="text"
+                name="po_number"
+                nullable="true"
+                comment="PO Number"/>
+
+        <column xsi:type="text"
+                name="gst_number"
+                nullable="true"
+                comment="GST Number"/>
+    </table>
+
+    <table name="sales_invoice_grid" resource="sales">
+        <column xsi:type="text"
+                name="delivery_instructions"
+                nullable="true"
+                comment="Delivery Instructions"/>
+
+        <column xsi:type="text"
+                name="po_number"
+                nullable="true"
+                comment="PO Number"/>
+
+        <column xsi:type="text"
+                name="gst_number"
+                nullable="true"
+                comment="GST Number"/>
+    </table>
+
+</schema>

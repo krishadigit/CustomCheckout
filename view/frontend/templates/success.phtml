@@ -1,0 +1,57 @@
+<?php
+
+$order = $block->getOrder();
+
+?>
+
+<?php if ($order->getId()): ?>
+
+<div class="custom-checkout-success">
+
+    <h3>
+        <?= $escaper->escapeHtml(__('Additional Information')) ?>
+    </h3>
+
+    <table class="data table">
+
+        <tr>
+            <th>
+                <?= $escaper->escapeHtml(__('Delivery Instructions')) ?>
+            </th>
+
+            <td>
+                <?= $escaper->escapeHtml(
+                    (string)$order->getData('delivery_instructions')
+                ) ?>
+            </td>
+        </tr>
+
+        <tr>
+            <th>
+                <?= $escaper->escapeHtml(__('PO Number')) ?>
+            </th>
+
+            <td>
+                <?= $escaper->escapeHtml(
+                    (string)$order->getData('po_number')
+                ) ?>
+            </td>
+        </tr>
+
+        <tr>
+            <th>
+                <?= $escaper->escapeHtml(__('GST Number')) ?>
+            </th>
+
+            <td>
+                <?= $escaper->escapeHtml(
+                    (string)$order->getData('gst_number')
+                ) ?>
+            </td>
+        </tr>
+
+    </table>
+
+</div>
+
+<?php endif; ?>
